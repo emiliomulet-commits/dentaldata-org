@@ -233,7 +233,7 @@ PIEZAS = {
  "derefter", "2029–2031", "Linje for tandbilleder",
  "Vi vil også tale med", "Vi vil også tale med…", "Ministeriet · Digital Health Denmark", "regionerne", "Regioner",
  "kommunerne", "Kommuner", "tandlægeforeningen", "Tandlægeforeningen", "universiteterne", "Universiteter",
- "Skal vi tale sammen?", "Skal vi tale sammen?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Skal vi tale sammen?", "Skal vi tale sammen?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """I Danmark søger vi ikke en isoleret pilot, men et institutionelt samarbejde: med ministeriet, den nye styrelse for digital sundhed,
  regionerne og kommunerne, for at definere indikatorer, der kan evaluere tandkontoen og udvide logikken fra SCOR til voksne. Og med de
  kæder, der allerede vil dele data, som første brugere. Kæderne finansierer konnektoren med deres anvendelse; evalueringen med offentlige

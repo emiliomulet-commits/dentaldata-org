@@ -176,7 +176,7 @@ def videos_mercado(html, pmk, vl):
                    f' <div class="wrap dd-arq-pie">{boton("p11", t["locucion"])}<a href="{base}p11/?modo=video" target="_blank" rel="noopener">{e(t["completa"])}</a>'
                    f'<small>{e(a[2])}</small></div>\n{noeud_fr() if pmk == "fr" else ""}</section>')
         elif "dd-videos-ld" in b:
-            dom = "https://dentaldata.softwareinabox.eu"
+            dom = "https://www.dentaldata.org"
             items = []
             for i, (pid, v) in enumerate(sorted(vids.items()), 1):
                 items.append({"@type": "ListItem", "position": i, "item": {"@type": "VideoObject", "name": v["titulo"],

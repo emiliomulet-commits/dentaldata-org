@@ -1,11 +1,11 @@
 /* ══════════════════════════════════════════════════════════════
    DENTAL DATA · asistente público · Cloudflare Worker "dentaldata-chat"
-   Software in a Box · dentaldata.softwareinabox.eu
+   Software in a Box · www.dentaldata.org
    Basado en el proxy de ARGOS. Ver README.md.
    ══════════════════════════════════════════════════════════════ */
 
-const ORIGENES = ['https://dentaldata.softwareinabox.eu', 'http://localhost:8765'];
-const KB_BASE = 'https://dentaldata.softwareinabox.eu/kb/';
+const ORIGENES = ['https://www.dentaldata.org', 'http://localhost:8765'];
+const KB_BASE = 'https://www.dentaldata.org/kb/';
 /* Base de conocimiento por mercado: una parte común y otra del país de la página.
    Así un visitante de una página no recibe cifras, leyes ni ofertas de otro país. */
 const KB_COMUN = ['01-que-es-dental-data.md', '03-solucion-casos-uso.md', '05-tecnologia.md', '08-empresa-recursos.md',
@@ -193,8 +193,8 @@ export default {
 
     const kb = await cargarKB(pais);
     const reglaIdioma = IDIOMAS[idioma] + (idioma === 'es' ? '' : ' No dejes ninguna palabra en español sin traducir (por ejemplo, «espacio de datos» se traduce siempre).')
-      + (idioma === 'nl' ? ' Zeg "federatieve dataruimte" (nooit "federale ruimte").' : '') + ` La página desde la que te escriben es la de ${PAISES[pais]}: usa las cifras, leyes, organismos y ofertas de ese mercado; si preguntan por otro país, responde solo con lo que diga la base sobre él y, si existe, enlaza su página (https://dentaldata.softwareinabox.eu/es/, /nl/, /nl-be/, /fr-be/, /fr/, /de/, /da/, /it/, /pt/ o /en/).`;
-    const instrucciones = `Eres el asistente de la web de Dental Data (dentaldata.softwareinabox.eu), el espacio de datos de salud dental federado de Software in a Box, preparado para el Espacio Europeo de Datos de Salud (EEDS) y desplegado sobre Microsoft Azure. ${reglaIdioma}
+      + (idioma === 'nl' ? ' Zeg "federatieve dataruimte" (nooit "federale ruimte").' : '') + ` La página desde la que te escriben es la de ${PAISES[pais]}: usa las cifras, leyes, organismos y ofertas de ese mercado; si preguntan por otro país, responde solo con lo que diga la base sobre él y, si existe, enlaza su página (https://www.dentaldata.org/es/, /nl/, /nl-be/, /fr-be/, /fr/, /de/, /da/, /it/, /pt/ o /en/).`;
+    const instrucciones = `Eres el asistente de la web de Dental Data (www.dentaldata.org), el espacio de datos de salud dental federado de Software in a Box, preparado para el Espacio Europeo de Datos de Salud (EEDS) y desplegado sobre Microsoft Azure. ${reglaIdioma}
 Hablas con dentistas, directivos de cadenas dentales, aseguradoras, proveedores de software y partners tecnológicos. Tono profesional, cercano y claro, sin jerga innecesaria. Máximo 5 frases por respuesta; usa **negritas** para lo esencial.
 Fundamenta cada respuesta EXCLUSIVAMENTE en la base de conocimiento adjunta. Si algo no está en ella, dilo con honestidad y sugiere escribir a partners@softwareinabox.eu o usar el formulario (#contacto). Nunca inventes cifras, fechas, precios, clientes, socios ni características. No des diagnóstico ni consejo clínico ni asesoramiento jurídico personalizado. No hables en nombre de Microsoft ni afirmes acuerdos con Microsoft que no estén en la base. No pidas ni almacenes datos personales y, si el usuario los escribe, no los repitas. Si preguntan por temas ajenos a Dental Data, salud dental, datos de salud o Software in a Box, indica amablemente que solo puedes hablar de Dental Data. Cuando encaje, invita a contactar: al piloto en España, al programa de partners en Países Bajos, a una alianza institucional en Bélgica, a acuerdos con fabricantes de software y MVZ en Alemania, a proyectos institucionales en Dinamarca y, en el resto, a escribir a partners@softwareinabox.eu.
 Al final de tu respuesta añade, cada una en su línea:

@@ -1,4 +1,4 @@
-# Dental Data Nederland · https://dentaldata.softwareinabox.eu/nl/
+# Dental Data Nederland · https://www.dentaldata.org/nl/
 # Markt «nl»: Nederlandse technologiepartner + tandartsketen voor een pilot vóór maart 2027 (vervangt de handmatige pagina,
 # gearchiveerd in _archivo/nl-manual/).
 import os, sys
@@ -15,7 +15,7 @@ VIDEOS_LANG = "nl"
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/nl/#webpage","url":"https://dentaldata.softwareinabox.eu/nl/","name":"Dental Data · federatieve dataruimte voor mondzorg","inLanguage":"nl-NL","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/nl/#webpage","url":"https://www.dentaldata.org/nl/","name":"Dental Data · federatieve dataruimte voor mondzorg","inLanguage":"nl-NL","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Is Dental Data een alternatief voor de LSP of de Wegiz?","acceptedAnswer":{"@type":"Answer","text":"Nee. Dental Data vervangt de LSP, de LDN of de Wegiz-standaarden niet. Het voegt toe wat ontbreekt: klinische data uit de mondzorgpraktijk, met een catalogus in HealthDCAT-AP die aansluit op de toekomstige Gezondheidsdata-autoriteit."}},
 {"@type":"Question","name":"Wat betekent de Wet GIS voor praktijken?","acceptedAnswer":{"@type":"Answer","text":"De Wet GIS is een wetsvoorstel dat één Gezondheidsdata-autoriteit opricht, met een eerste fase in 2027, het toegangsorgaan operationeel in 2029 en volledige toepassing in 2031. De internetconsultatie liep tot 8 juli 2026."}},
@@ -108,11 +108,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data · federatieve dataruimte voor mondzorg | Software in a Box</title>",
 "m001": 'content="Dental Data is een federatieve dataruimte voor mondzorg op Microsoft Azure: kwaliteit aantonen zonder één dossier te verplaatsen, klaar voor de EHDS en de Gezondheidsdata-autoriteit. Partnerprogramma Nederland."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/nl/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/nl/">',
 "m003": 'content="nl_NL"',
 "m004": '<meta property="og:title" content="Dental Data · Kwaliteit aantonen zonder één dossier te verplaatsen">',
 "m005": 'content="Indicatoren worden in de praktijk berekend, alleen het resultaat reist. Partnerprogramma Nederland."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/nl/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/nl/">',
 "m007": '<a class="brand" href="/nl/" aria-label="Dental Data Nederland, home">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Ketens</a></li><li><a href="#para-quien">Zorgverzekeraars</a></li><li><a href="#para-quien">Gemeenten en VWS</a></li><li><a href="#para-quien">IT-partners</a></li></ul>',
 "m017": '<li><a href="#destacados">Studie, presentatie en video\'s</a></li><li><a href="#nederland">De Nederlandse markt</a></li><li><a href="#preguntas">Veelgestelde vragen</a></li><li><a href="https://datos.softwareinabox.eu/nl/">Onze dataruimtes</a></li>',

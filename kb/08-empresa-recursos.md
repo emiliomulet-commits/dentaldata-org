@@ -5,11 +5,11 @@
 - Otros productos: COGNITIV (servidor de IA soberana) y ARGOS (agente de cumplimiento normativo de datos).
 
 ## Documentos públicos
-- Estudio comparativo en inglés (PDF, 45 p.): https://dentaldata.softwareinabox.eu/docs/dental-health-data-spaces-europe-ehds.pdf
-- Mismo estudio en neerlandés (PDF, 48 p.): https://dentaldata.softwareinabox.eu/docs/tandheelkundige-gezondheidsdataruimtes-europa-ehds.pdf
-- Presentación España–Países Bajos en inglés (PDF, 32 diapositivas): https://dentaldata.softwareinabox.eu/docs/dental-data-es-nl-presentation-en.pdf
+- Estudio comparativo en inglés (PDF, 45 p.): https://www.dentaldata.org/docs/dental-health-data-spaces-europe-ehds.pdf
+- Mismo estudio en neerlandés (PDF, 48 p.): https://www.dentaldata.org/docs/tandheelkundige-gezondheidsdataruimtes-europa-ehds.pdf
+- Presentación España–Países Bajos en inglés (PDF, 32 diapositivas): https://www.dentaldata.org/docs/dental-data-es-nl-presentation-en.pdf
 - Vídeo completo "Dental Data: Europe's Invisible Opportunity" (11 min 35 s, inglés, presentadores generados con IA): https://www.youtube.com/watch?v=wGCGvV_ksMY
 - Todavía no hay versión en español del estudio.
 
 ## Contacto
-partners@softwareinabox.eu · +34 601 398 868 · formulario: https://dentaldata.softwareinabox.eu/es/#contacto
+partners@softwareinabox.eu · +34 601 398 868 · formulario: https://www.dentaldata.org/es/#contacto

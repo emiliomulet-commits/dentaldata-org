@@ -1,6 +1,6 @@
 # Base de conocimiento pública de Dental Data
 
-Contenido apto para publicar. Lo usa el asistente de https://dentaldata.softwareinabox.eu/es/.
+Contenido apto para publicar. Lo usa el asistente de https://www.dentaldata.org/es/.
 No incluye evaluaciones 0–10 de componentes, precios, nombres de clientes ni documentación interna.
 
 - 01-que-es-dental-data.md · qué es Dental Data, para quién y la propuesta de valor

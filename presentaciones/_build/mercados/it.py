@@ -234,7 +234,7 @@ PIEZAS = {
  "poi", "2029–2031", "Linea per le immagini dentali",
  "Vogliamo parlare anche con", "Vogliamo parlare anche con…", "CAO-FNOMCeO · ANDI · AIO", "software", "Software house",
  "agenas", "AGENAS", "regioni", "Regioni", "fondi", "Fondi sanitari",
- "Ne parliamo?", "Ne parliamo?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Ne parliamo?", "Ne parliamo?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """In Italia cerchiamo una catena odontoiatrica o un fondo sanitario integrativo per un primo progetto di indicatori di qualità tra
  studi. Il caso d'uso stesso finanzia il connettore. Nel duemilaventisette il primo progetto; poi consolidiamo i progetti; nel
  duemilaventinove un insieme di dati catalogato e pronto per lo spazio europeo; poi le immagini dentali. Vogliamo parlare anche con le

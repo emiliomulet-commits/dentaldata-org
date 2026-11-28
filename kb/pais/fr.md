@@ -1,6 +1,6 @@
 # Dental Data en Francia
 
-Página: https://dentaldata.softwareinabox.eu/fr/ (francés).
+Página: https://www.dentaldata.org/fr/ (francés).
 
 ## Qué proponemos
 «Le 100 % santé a changé qui paie. Il reste à mesurer ce que l'on obtient.» Dental Data mide resultados clínicos dentales en los cabinets y centres de santé sin mover expedientes: los indicadores se calculan en origen y solo circula el resultado agregado. El nodo puede alojarse en Microsoft Azure (región UE) o en un alojador soberano con certificación HDS y calificación SecNumCloud; el conector Eclipse EDC, el catálogo HealthDCAT-AP y los contratos ODRL no cambian. Dental Data no aloja historias clínicas centralizadas y no afirma certificaciones propias.

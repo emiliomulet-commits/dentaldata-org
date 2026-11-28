@@ -1,6 +1,6 @@
 # Dental Data i Danmark
 
-Side: https://dentaldata.softwareinabox.eu/da/
+Side: https://www.dentaldata.org/da/
 
 ## Hvad vi foreslår
 I Danmark behøver det fødererede dataområde ikke at bevise værdien af data om mundsundhed: SCOR har gjort det siden 1972 for børn og unge. Værdien ligger i at bringe samme logik til voksne og til de private klinikker og kæder, med en fødereret model der passer til den nye styring (Digital Sundhed Danmark).

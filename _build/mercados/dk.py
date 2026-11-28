@@ -1,4 +1,4 @@
-# Dental Data Danmark · https://dentaldata.softwareinabox.eu/da/
+# Dental Data Danmark · https://www.dentaldata.org/da/
 # Marked «dk»: institutionel alliance (Sundhedsdatastyrelsen, regionerne, Tandlægeforeningen), SCOR-logikken udvidet til voksne. Intet pilotopråb.
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -12,7 +12,7 @@ PERMITIDO = ['lang="es"', "Español", "España"]
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/da/#webpage","url":"https://dentaldata.softwareinabox.eu/da/","name":"Dental Data Danmark · Fødereret dentalt dataområde","inLanguage":"da-DK","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"DK"},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/da/#webpage","url":"https://www.dentaldata.org/da/","name":"Dental Data Danmark · Fødereret dentalt dataområde","inLanguage":"da-DK","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"DK"},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Forlader mine data klinikken?","acceptedAnswer":{"@type":"Answer","text":"Nej. Journalerne bliver i hver kliniks, kædes eller forsikringsselskabs eget system. Kun samtykker, metadata og aggregerede resultater deles, efter brugskontrakter som maskinen håndhæver."}},
 {"@type":"Question","name":"Hvad tilfører Dental Data i forhold til SCOR?","acceptedAnswer":{"@type":"Answer","text":"SCOR har siden 1972 registreret børn og unges tandsundhed. For voksne, som behandles i private klinikker og kæder, findes der intet tilsvarende. Dental Data bringer samme logik til voksne uden at centralisere journaler."}},
@@ -105,11 +105,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data Danmark · Fødereret dentalt dataområde til EHDS | Software in a Box</title>",
 "m001": 'content="Dental Data er et fødereret dentalt dataområde på Microsoft Azure: SCOR-logikken udvidet til voksne og private klinikker, uden at centralisere journaler. Til Det europæiske sundhedsdataområde (EHDS)."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/da/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/da/">',
 "m003": 'content="da_DK"',
 "m004": '<meta property="og:title" content="Dental Data Danmark · Dit dentale dataområde starter her">',
 "m005": 'content="Børnenes tandsundhed er i SCOR. Dental Data gør voksentandplejen synlig, uden at en eneste journal forlader klinikken."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/da/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/da/">',
 "m007": '<a class="brand" href="/da/" aria-label="Dental Data Danmark, forside">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Myndigheder</a></li><li><a href="#para-quien">Regioner</a></li><li><a href="#para-quien">Tandlægeforeningen</a></li><li><a href="#para-quien">Kæder og integratorer</a></li></ul>',
 "m017": '<li><a href="#destacados">Undersøgelse, præsentation og videoer</a></li><li><a href="#marked">Det danske marked</a></li><li><a href="#preguntas">Ofte stillede spørgsmål</a></li><li><a href="https://datos.softwareinabox.eu/da/">Vores dataområder</a></li>',

@@ -1,6 +1,6 @@
 # Estudio comparativo (texto íntegro, en inglés)
 
-Fuente: Software in a Box, "Dental health data spaces in Europe · Comparative study", noviembre de 2026. PDF público: https://dentaldata.softwareinabox.eu/docs/dental-health-data-spaces-europe-ehds.pdf
+Fuente: Software in a Box, "Dental health data spaces in Europe · Comparative study", noviembre de 2026. PDF público: https://www.dentaldata.org/docs/dental-health-data-spaces-europe-ehds.pdf
 
 Contents
 Executive summary4

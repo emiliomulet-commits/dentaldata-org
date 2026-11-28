@@ -1,4 +1,4 @@
-# Dental Data Deutschland · https://dentaldata.softwareinabox.eu/de/
+# Dental Data Deutschland · https://www.dentaldata.org/de/
 # Markt «de»: Ergänzung zur ePA und zum FDZ Gesundheit für PVS-Hersteller, MVZ und Integratoren. Kein Pilotaufruf.
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -12,7 +12,7 @@ PERMITIDO = ['lang="es"', "Español", "España"]
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/de/#webpage","url":"https://dentaldata.softwareinabox.eu/de/","name":"Dental Data Deutschland · Föderierter zahnmedizinischer Datenraum","inLanguage":"de-DE","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"DE"},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/de/#webpage","url":"https://www.dentaldata.org/de/","name":"Dental Data Deutschland · Föderierter zahnmedizinischer Datenraum","inLanguage":"de-DE","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"DE"},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Verlassen meine Daten die Praxis?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Akten bleiben in der Praxisverwaltungssoftware jeder Praxis, jedes MVZ oder jeder Kette. Ausgetauscht werden nur Einwilligungen, Metadaten und aggregierte Ergebnisse, nach Nutzungsverträgen, die die Maschine durchsetzt."}},
 {"@type":"Question","name":"Konkurriert Dental Data mit der ePA oder dem FDZ Gesundheit?","acceptedAnswer":{"@type":"Answer","text":"Nein. Dental Data ergänzt die fehlenden Bausteine: zertifizierbare Konnektoren für Praxissoftware, Prüfung von Format und Datenqualität vor dem Hochladen, föderierte Analysen für Ketten und MVZ sowie Kataloge mit standardisierten Metadaten."}},
@@ -105,11 +105,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data Deutschland · Föderierter zahnmedizinischer Datenraum für den EHDS | Software in a Box</title>",
 "m001": 'content="Dental Data ist ein föderierter zahnmedizinischer Datenraum auf Microsoft Azure: Datenqualität, Konnektoren für Praxissoftware und föderierte Analysen für MVZ, als Ergänzung zur ePA und zum FDZ Gesundheit."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/de/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/de/">',
 "m003": 'content="de_DE"',
 "m004": '<meta property="og:title" content="Dental Data Deutschland · Ihr zahnmedizinischer Datenraum beginnt hier">',
 "m005": 'content="Die ePA steht. Dental Data liefert die fehlenden Bausteine: Datenqualität, Konnektoren für PVS-Hersteller und föderierte Analysen für MVZ."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/de/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/de/">',
 "m007": '<a class="brand" href="/de/" aria-label="Dental Data Deutschland, Startseite">',
 "m015": '<ul id="m2"><li><a href="#para-quien">PVS-Hersteller</a></li><li><a href="#para-quien">MVZ und Ketten</a></li><li><a href="#para-quien">Azure-Integratoren</a></li><li><a href="#para-quien">Industrie und Forschung</a></li></ul>',
 "m017": '<li><a href="#destacados">Studie, Präsentation und Videos</a></li><li><a href="#markt">Der deutsche Markt</a></li><li><a href="#preguntas">Häufige Fragen</a></li><li><a href="https://datos.softwareinabox.eu/de/">Unsere Datenräume</a></li>',

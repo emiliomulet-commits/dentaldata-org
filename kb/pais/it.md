@@ -1,6 +1,6 @@
 # Dental Data en Italia
 
-Página: https://dentaldata.softwareinabox.eu/it/ (italiano).
+Página: https://www.dentaldata.org/it/ (italiano).
 
 ## Qué proponemos
 «Oltre 10 miliardi di spesa privata, nessun dato sui risultati.» Dental Data da a cadenas odontológicas y fondos sanitarios integrativos resultados clínicos comparables entre consultas sin mover historias clínicas, y conecta el dato dental privado con el Ecosistema Dati Sanitari cuando se designe el organismo de acceso. Buscamos una cadena o un fondo integrativo para un primer proyecto de indicadores de calidad; queremos hablar con software house, CAO-FNOMCeO, ANDI, AIO, AGENAS y las regiones.

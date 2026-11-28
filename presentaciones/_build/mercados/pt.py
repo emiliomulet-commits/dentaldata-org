@@ -235,7 +235,7 @@ PIEZAS = {
  "depois", "2029–2031", "Linha de imagem dentária",
  "Queremos falar também com", "Queremos falar também com…", "SNS · DGS · ERS", "ordem", "Ordem dos Médicos Dentistas",
  "universidades", "Universidades", "software", "Software de gestão", "seguradoras", "Seguradoras",
- "Falamos?", "Falamos?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Falamos?", "Falamos?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """Em Portugal procuramos uma rede de clínicas ou uma seguradora com rede dentária para um primeiro projeto de indicadores de
  qualidade. O próprio caso de uso financia o conector. E propomos ao Serviço Nacional de Saúde e ao regulador medir os resultados do
  cheque-dentista, do novo cheque-prótese e dos consultórios dos centros de saúde, sem centralizar fichas. Em dois mil e vinte e sete, o

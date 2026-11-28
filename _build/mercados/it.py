@@ -1,4 +1,4 @@
-# Dental Data Italia · https://dentaldata.softwareinabox.eu/it/
+# Dental Data Italia · https://www.dentaldata.org/it/
 # Mercato «it»: catene odontoiatriche e fondi sanitari integrativi; informazione verificabile, mai promozione (comma 525).
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -14,7 +14,7 @@ VIDEOS_LANG = "it"
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/it/#webpage","url":"https://dentaldata.softwareinabox.eu/it/","name":"Dental Data Italia · Spazio di dati odontoiatrici federato","inLanguage":"it-IT","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/it/#webpage","url":"https://www.dentaldata.org/it/","name":"Dental Data Italia · Spazio di dati odontoiatrici federato","inLanguage":"it-IT","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"I dati escono dallo studio?","acceptedAnswer":{"@type":"Answer","text":"No. Le cartelle restano nel software gestionale di ogni studio, catena o fondo. Si muovono solo consensi, metadati e risultati aggregati, secondo contratti d’uso che la macchina fa rispettare."}},
 {"@type":"Question","name":"Che rapporto c’è con il Fascicolo Sanitario Elettronico?","acceptedAnswer":{"@type":"Answer","text":"Dental Data non sostituisce il Fascicolo Sanitario Elettronico. Porta il dato odontoiatrico, oggi quasi tutto fuori dal SSN, in un formato interoperabile e con un catalogo HealthDCAT-AP, pronto a collegarsi all’Ecosistema Dati Sanitari."}},
@@ -109,11 +109,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data Italia · Spazio di dati odontoiatrici federato per l’EHDS | Software in a Box</title>",
 "m001": 'content="Dental Data è uno spazio di dati odontoiatrici federato su Microsoft Azure: misurare la qualità tra gli studi senza spostare una sola cartella clinica. Per catene, fondi sanitari integrativi e software house."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/it/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/it/">',
 "m003": 'content="it_IT"',
 "m004": '<meta property="og:title" content="Dental Data Italia · Misurare la qualità tra gli studi senza spostare una sola cartella">',
 "m005": 'content="Gli indicatori si calcolano nello studio, viaggia solo il risultato."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/it/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/it/">',
 "m007": '<a class="brand" href="/it/" aria-label="Dental Data Italia, home">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Catene odontoiatriche</a></li><li><a href="#para-quien">Fondi e assicurazioni</a></li><li><a href="#para-quien">Regioni e ASL</a></li><li><a href="#para-quien">Software house</a></li></ul>',
 "m017": '<li><a href="#destacados">Studio, presentazione e video</a></li><li><a href="#mercato">Il mercato italiano</a></li><li><a href="#preguntas">Domande frequenti</a></li><li><a href="https://datos.softwareinabox.eu/it/">I nostri spazi di dati</a></li>',

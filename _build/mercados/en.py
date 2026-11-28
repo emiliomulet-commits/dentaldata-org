@@ -1,4 +1,4 @@
-# Dental Data · página europea en inglés (británico) · https://dentaldata.softwareinabox.eu/en/
+# Dental Data · página europea en inglés (británico) · https://www.dentaldata.org/en/
 # Mercado «eu»: partners de Microsoft e integradores, financiadores, consorcios UE y organizaciones de cualquier país.
 
 SALIDA = "en/index.html"
@@ -7,7 +7,7 @@ PERMITIDO = ['lang="es"', "Español", "España", "SEDIA"]
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/en/#webpage","url":"https://dentaldata.softwareinabox.eu/en/","name":"Dental Data · Federated dental data space for Europe","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"Europe"},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/en/#webpage","url":"https://www.dentaldata.org/en/","name":"Dental Data · Federated dental data space for Europe","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"Europe"},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does my data leave the practice?","acceptedAnswer":{"@type":"Answer","text":"No. Records stay in each practice's, chain's or insurer's own software. Only consents, metadata and aggregated results move, under machine-enforced usage contracts."}},
 {"@type":"Question","name":"In which countries is Dental Data available?","acceptedAnswer":{"@type":"Answer","text":"We start in Spain and the Netherlands, with pages for Belgium (Dutch and French), Germany and Denmark. France, Italy and Portugal are being studied."}},
@@ -102,12 +102,12 @@ REEMPLAZOS = [
  "<title>Dental Data · Federated dental data space for the EHDS in Europe | Software in a Box</title>"),
 ('content="Dental Data es un espacio de datos dental federado sobre Microsoft Azure: indicadores de calidad entre clínicas e IA sobre imágenes sin que los datos salgan de la consulta. Buscamos cadenas y aseguradoras para el piloto en España."',
  'content="Dental Data is a federated dental data space on Microsoft Azure for the European Health Data Space: quality indicators across practices and AI on images without data leaving the practice. Partners wanted across Europe."'),
-('<link rel="canonical" href="https://dentaldata.softwareinabox.eu/es/">', '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/en/">'),
+('<link rel="canonical" href="https://www.dentaldata.org/es/">', '<link rel="canonical" href="https://www.dentaldata.org/en/">'),
 ('content="es_ES"', 'content="en_GB"'),
 ('<meta property="og:title" content="Dental Data · Tu espacio de datos dental empieza aquí">', '<meta property="og:title" content="Dental Data · Your dental data space starts here">'),
 ('content="Compara la calidad entre tus clínicas y aplica IA a las imágenes sin mover un solo expediente. Piloto en España antes de marzo de 2027."',
  'content="Compare quality across practices and apply AI to images without moving a single record. One federated dental data space for Europe."'),
-('<meta property="og:url" content="https://dentaldata.softwareinabox.eu/es/">', '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/en/">'),
+('<meta property="og:url" content="https://www.dentaldata.org/es/">', '<meta property="og:url" content="https://www.dentaldata.org/en/">'),
 # ---- cabecera visible ----
 ('<a class="brand" href="/es/" aria-label="Dental Data España, inicio">', '<a class="brand" href="/en/" aria-label="Dental Data Europe, home">'),
 ('<span class="sub">sobre Microsoft Azure</span>', '<span class="sub">on Microsoft Azure</span>'),

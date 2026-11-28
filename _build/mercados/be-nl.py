@@ -1,4 +1,4 @@
-# Dental Data België (Nederlands) · https://dentaldata.softwareinabox.eu/nl-be/
+# Dental Data België (Nederlands) · https://www.dentaldata.org/nl-be/
 # Markt «be»: institutionele alliantie (Health Data Agency, RIZIV, ziekenfondsen, beroepsverenigingen), geen pilootoproep.
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -12,7 +12,7 @@ PERMITIDO = ['lang="es"', "Español", "España"]
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/nl-be/#webpage","url":"https://dentaldata.softwareinabox.eu/nl-be/","name":"Dental Data België · Gefedereerde tandheelkundige dataruimte","inLanguage":"nl-BE","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"BE"},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/nl-be/#webpage","url":"https://www.dentaldata.org/nl-be/","name":"Dental Data België · Gefedereerde tandheelkundige dataruimte","inLanguage":"nl-BE","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"BE"},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Verlaten mijn gegevens de praktijk?","acceptedAnswer":{"@type":"Answer","text":"Nee. De dossiers blijven in de software van elke praktijk, keten of verzekeraar. Alleen toestemmingen, metadata en geaggregeerde resultaten worden gedeeld, onder gebruikscontracten die de machine afdwingt."}},
 {"@type":"Question","name":"Wat voegt Dental Data toe aan de gegevens van het RIZIV?","acceptedAnswer":{"@type":"Answer","text":"De facturatie aan het RIZIV en de ziekenfondsen levert gestructureerde gegevens over vergoede prestaties. Het volledige dossier en de niet-vergoede behandelingen blijven in de praktijksoftware. Dental Data maakt dat deel zichtbaar zonder het te centraliseren."}},
@@ -105,11 +105,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data België · Gefedereerde tandheelkundige dataruimte voor de EHDS | Software in a Box</title>",
 "m001": 'content="Dental Data is een gefedereerde tandheelkundige dataruimte op Microsoft Azure: het volledige dossier en de niet-vergoede zorg zichtbaar maken zonder gegevens te centraliseren. Een aanvulling op het RIZIV voor de EHDS."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/nl-be/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/nl-be/">',
 "m003": 'content="nl_BE"',
 "m004": '<meta property="og:title" content="Dental Data België · Uw tandheelkundige dataruimte begint hier">',
 "m005": 'content="Het RIZIV ziet wat vergoed wordt. Dental Data maakt de rest van het tandheelkundige dossier zichtbaar, zonder één dossier te verplaatsen."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/nl-be/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/nl-be/">',
 "m007": '<a class="brand" href="/nl-be/" aria-label="Dental Data België, home">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Instellingen</a></li><li><a href="#para-quien">Ziekenfondsen</a></li><li><a href="#para-quien">Beroepsverenigingen</a></li><li><a href="#para-quien">Ketens en integratoren</a></li></ul>',
 "m017": '<li><a href="#destacados">Studie, presentatie en video\'s</a></li><li><a href="#markt">De Belgische markt</a></li><li><a href="#preguntas">Veelgestelde vragen</a></li><li><a href="https://datos.softwareinabox.eu/nl-be/">Onze dataruimtes</a></li>',

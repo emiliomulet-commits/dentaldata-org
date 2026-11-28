@@ -3,11 +3,11 @@ main = "worker.js"
 compatibility_date = "2026-11-01"
 # Secretos (no se guardan aquí):
 #   wrangler secret put ANTHROPIC_API_KEY   (o DENTAL_DATA)
-#   wrangler secret put GITHUB_TOKEN        (token de GitHub con permiso Contents: Read and write SOLO en siab-dentaldata-dev)
+#   wrangler secret put GITHUB_TOKEN        (token de GitHub con permiso Contents: Read and write SOLO en dentaldata-org-dev)
 [vars]
 MODEL = "claude-haiku-5-5"
 LIMITE_DIA = "30"
-GITHUB_REPO = "emiliomulet-commits/siab-dentaldata-dev"
+GITHUB_REPO = "emiliomulet-commits/dentaldata-org-dev"
 GITHUB_BRANCH = "main"
 GITHUB_DIR = "_registro"
 

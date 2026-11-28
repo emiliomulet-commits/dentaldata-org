@@ -153,7 +153,7 @@ PIEZAS["p10"] = ([
  "ensuite", "2029–2031", "Ligne d'imagerie dentaire",
  "Nous voulons aussi parler avec", "Nous voulons aussi parler avec…", "INAMI · HDA · eHealth · AIM", "associations", "SMD et VVT",
  "conseil", "Conseil de l'Art dentaire", "logiciels", "Logiciels homologués", "groupes", "Groupes de cabinets",
- "On en parle ?", "On en parle ?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "On en parle ?", "On en parle ?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """En Belgique, nous ne voulons pas commencer par un pilote isolé, mais par une alliance. Nous voulons définir avec l'INAMI, la
  Health Data Agency, la plateforme eHealth et les mutualités les premiers indicateurs de résultats dentaires, et travailler avec des
  chaînes et des groupes de cabinets qui veulent mesurer leur qualité dès maintenant. Les groupes financent le connecteur par leur cas

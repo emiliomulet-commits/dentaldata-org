@@ -1,4 +1,4 @@
-# Dental Data France · https://dentaldata.softwareinabox.eu/fr/
+# Dental Data France · https://www.dentaldata.org/fr/
 # Marché «fr» : complémentaires et réseaux de centres de santé dentaires ; nœud sur Azure (région UE) ou chez un hébergeur souverain.
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -14,7 +14,7 @@ VIDEOS_LANG = "fr"
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/fr/#webpage","url":"https://dentaldata.softwareinabox.eu/fr/","name":"Dental Data France · Espace de données dentaires fédéré","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/fr/#webpage","url":"https://www.dentaldata.org/fr/","name":"Dental Data France · Espace de données dentaires fédéré","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Les données sont-elles hébergées chez Microsoft ?","acceptedAnswer":{"@type":"Answer","text":"Le nœud peut fonctionner sur Microsoft Azure dans l’Union européenne ou chez un hébergeur souverain certifié pour les données de santé. Dans les deux cas, les dossiers ne quittent pas le cabinet : seuls des résultats agrégés circulent."}},
 {"@type":"Question","name":"Qu’apporte Dental Data aux complémentaires ?","acceptedAnswer":{"@type":"Answer","text":"Des résultats cliniques mesurés dans les cabinets de leurs réseaux, sans centraliser les dossiers : de quoi évaluer le 100 % santé et la qualité des réseaux, avec l’interdiction stricte d’utiliser ces données pour la publicité ou pour fixer des primes."}},
@@ -109,11 +109,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data France · Espace de données dentaires fédéré pour l’EEDS | Software in a Box</title>",
 "m001": 'content="Dental Data est un espace de données dentaires fédéré : mesurer la qualité des soins dentaires sans déplacer un seul dossier. Nœud sur Microsoft Azure en Europe ou chez un hébergeur souverain. Pour les complémentaires et les centres de santé."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/fr/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/fr/">',
 "m003": 'content="fr_FR"',
 "m004": '<meta property="og:title" content="Dental Data France · Mesurer la qualité des soins dentaires sans déplacer un seul dossier">',
 "m005": 'content="Les indicateurs sont calculés au cabinet, seul le résultat circule. Hébergement en Europe, avec une option souveraine."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/fr/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/fr/">',
 "m007": '<a class="brand" href="/fr/" aria-label="Dental Data France, accueil">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Complémentaires</a></li><li><a href="#para-quien">Centres de santé et réseaux</a></li><li><a href="#para-quien">Assurance maladie et ARS</a></li><li><a href="#para-quien">Éditeurs et DSI</a></li></ul>',
 "m017": '<li><a href="#destacados">Étude, présentation et vidéos</a></li><li><a href="#marche">Le marché français</a></li><li><a href="#preguntas">Questions fréquentes</a></li><li><a href="https://datos.softwareinabox.eu/fr/">Nos espaces de données</a></li>',
