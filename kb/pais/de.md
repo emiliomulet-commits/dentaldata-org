@@ -1,6 +1,6 @@
 # Dental Data en Alemania
 
-Página: https://dentaldata.softwareinabox.eu/de/
+Página: https://www.dentaldata.org/de/
 
 ## Qué proponemos
 En Alemania no se compite con la ePA ni con el FDZ Gesundheit. La oportunidad está en las piezas que faltan: conectores certificables para el software de consulta dental (PVS), validación del formato y la calidad del dato antes de subirlo, analítica federada para cadenas y MVZ con capital inversor (iMVZ) que necesitan comparar resultados entre centros, y catálogos con metadatos estandarizados.

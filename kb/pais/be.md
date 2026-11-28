@@ -1,6 +1,6 @@
 # Dental Data en Bélgica
 
-Páginas: https://dentaldata.softwareinabox.eu/nl-be/ (neerlandés) y https://dentaldata.softwareinabox.eu/fr-be/ (francés).
+Páginas: https://www.dentaldata.org/nl-be/ (neerlandés) y https://www.dentaldata.org/fr-be/ (francés).
 
 ## Qué proponemos
 En Bélgica el espacio federado no compite con el INAMI/RIZIV: completa lo que hoy queda fuera, es decir, los tratamientos no reembolsados y el expediente completo, que están en el software de cada consulta. Encaja con la necesidad declarada por la Health Data Agency (HDA) de llegar a los proveedores independientes y de contar con intermediarios y titulares de datos de confianza.

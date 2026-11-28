@@ -240,7 +240,7 @@ PIEZAS = {
  "ensuite", "2029–2031", "Ligne d'imagerie dentaire",
  "Nous voulons aussi parler avec", "Nous voulons aussi parler avec…", "ANS · ONCD", "éditeurs", "Éditeurs Ségur",
  "hébergement", "Hébergeurs HDS / SecNumCloud", "ordre", "Ordre", "syndicats", "CDF et FSDL",
- "On en parle ?", "On en parle ?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "On en parle ?", "On en parle ?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """En France, nous cherchons une complémentaire ou un réseau de centres de santé dentaires pour un premier projet d'indicateurs
  de qualité. Le cas d'usage finance le connecteur, et le client choisit où le nœud est hébergé : sur Azure, dans l'Union européenne, ou
  chez un hébergeur souverain certifié pour les données de santé. En deux mille vingt-sept, les premiers nœuds ; puis nous consolidons les

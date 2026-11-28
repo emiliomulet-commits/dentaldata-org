@@ -26,7 +26,7 @@ Instrucciones para quien edite esta web (personas, Claude Code o Copilot). GitHu
 ```html
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
-<meta property="og:image" content="https://dentaldata.softwareinabox.eu/assets/brand/og-dentaldata.png">
+<meta property="og:image" content="https://www.dentaldata.org/assets/brand/og-dentaldata.png">
 
 <!-- Cabecera (fondo oscuro), altura 40 px -->
 <a class="brand" href="/es/"><img class="logo" src="/assets/brand/dentaldata-logo-horizontal-white.svg" alt="Dental Data" width="220" height="40"></a>

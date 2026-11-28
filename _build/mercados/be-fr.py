@@ -1,4 +1,4 @@
-# Dental Data Belgique (français) · https://dentaldata.softwareinabox.eu/fr-be/
+# Dental Data Belgique (français) · https://www.dentaldata.org/fr-be/
 # Marché «be» : alliance institutionnelle (Health Data Agency, INAMI, mutualités, associations professionnelles), pas d'appel à pilote.
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -12,7 +12,7 @@ PERMITIDO = ['lang="es"', "Español", "España"]
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/fr-be/#webpage","url":"https://dentaldata.softwareinabox.eu/fr-be/","name":"Dental Data Belgique · Espace de données dentaires fédéré","inLanguage":"fr-BE","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"BE"},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/fr-be/#webpage","url":"https://www.dentaldata.org/fr-be/","name":"Dental Data Belgique · Espace de données dentaires fédéré","inLanguage":"fr-BE","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#organization","name":"Software in a Box","url":"https://www.softwareinabox.eu/"},"areaServed":"BE"},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Mes données quittent-elles le cabinet ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les dossiers restent dans le logiciel de chaque cabinet, chaîne ou assureur. Seuls les consentements, les métadonnées et les résultats agrégés circulent, selon des contrats d’utilisation appliqués par la machine."}},
 {"@type":"Question","name":"Qu’apporte Dental Data aux données de l’INAMI ?","acceptedAnswer":{"@type":"Answer","text":"La facturation à l’INAMI et aux mutualités produit des données structurées sur les prestations remboursées. Le dossier complet et les soins non remboursés restent dans le logiciel du cabinet. Dental Data rend cette partie visible sans la centraliser."}},
@@ -105,11 +105,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data Belgique · Espace de données dentaires fédéré pour l’EEDS | Software in a Box</title>",
 "m001": 'content="Dental Data est un espace de données dentaires fédéré sur Microsoft Azure : rendre visibles le dossier complet et les soins non remboursés sans centraliser les données. Un complément à l’INAMI pour l’EEDS."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/fr-be/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/fr-be/">',
 "m003": 'content="fr_BE"',
 "m004": '<meta property="og:title" content="Dental Data Belgique · Votre espace de données dentaires commence ici">',
 "m005": 'content="L’INAMI voit ce qui est remboursé. Dental Data rend visible le reste du dossier dentaire, sans déplacer un seul dossier."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/fr-be/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/fr-be/">',
 "m007": '<a class="brand" href="/fr-be/" aria-label="Dental Data Belgique, accueil">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Institutions</a></li><li><a href="#para-quien">Mutualités</a></li><li><a href="#para-quien">Associations professionnelles</a></li><li><a href="#para-quien">Chaînes et intégrateurs</a></li></ul>',
 "m017": '<li><a href="#destacados">Étude, présentation et vidéos</a></li><li><a href="#marche">Le marché belge</a></li><li><a href="#preguntas">Questions fréquentes</a></li><li><a href="https://datos.softwareinabox.eu/fr-be/">Nos espaces de données</a></li>',

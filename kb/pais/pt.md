@@ -1,6 +1,6 @@
 # Dental Data en Portugal
 
-Página: https://dentaldata.softwareinabox.eu/pt/ (portugués europeo).
+Página: https://www.dentaldata.org/pt/ (portugués europeo).
 
 ## Qué proponemos
 Medir la calidad entre clínicas sin mover un solo proceso clínico, para aseguradoras con red, redes de clínicas y los programas públicos de salud oral (cheque-dentista, cheque-prótese y consultorios del SNS). Buscamos una red de clínicas o una aseguradora con red dental para un primer proyecto de indicadores; proponemos al SNS y al regulador medir los resultados de los programas.

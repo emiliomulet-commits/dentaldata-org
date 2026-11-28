@@ -132,7 +132,7 @@ PIEZAS["p10"] = ([
  "daarna", "2029–2031", "Lijn voor tandheelkundige beelden",
  "We willen ook praten met", "We willen ook praten met…", "RIZIV · HDA · eHealth · IMA", "verenigingen", "VVT en SMD",
  "raad", "Raad voor de Tandheelkunde", "software", "Erkende software", "groepen", "Praktijkgroepen",
- "Praten we?", "Praten we?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Praten we?", "Praten we?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """In België willen we niet beginnen met een geïsoleerde pilot, maar met een alliantie. We willen met het RIZIV, de Health Data
  Agency, het eHealth-platform en de ziekenfondsen de eerste indicatoren voor tandheelkundige resultaten bepalen, en met ketens en
  praktijkgroepen die nu al hun kwaliteit willen meten. De groepen financieren de connector met hun interne toepassing; het onderzoek met

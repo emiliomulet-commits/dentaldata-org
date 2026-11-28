@@ -235,7 +235,7 @@ PIEZAS = {
  "then", "2029–2031", "Dental imaging line",
  "We also want to talk to", "We also want to talk to…", "Dental software vendors", "industry", "Dental industry",
  "projects", "EU projects", "research", "Research", "associations", "Professional associations",
- "Shall we talk?", "Shall we talk?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Shall we talk?", "Shall we talk?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """We are looking for technology partners, dental software vendors and industry partners across Europe, and for chains and
  insurers ready to start in their own country. Our country pages explain what we are looking for in each market. Your own use case
  funds the connector, and countries share the costs. Between two thousand twenty-seven and two thousand twenty-nine we will connect the

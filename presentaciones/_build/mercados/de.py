@@ -241,7 +241,7 @@ PIEZAS = {
  "danach", "2029–2031", "Linie für zahnärztliche Bilder",
  "Wir wollen auch sprechen mit", "Wir wollen auch sprechen mit…", "KZBV · GKV-Spitzenverband", "bundeszahnärztekammer", "BZÄK",
  "institut", "IDZ", "gematik", "gematik", "bfarm", "BfArM",
- "Sprechen wir?", "Sprechen wir?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Sprechen wir?", "Sprechen wir?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """In Deutschland suchen wir Hersteller von Praxissoftware, die den Konnektor ihren Kunden als weiteren Dienst anbieten wollen, und
  einen MVZ-Verbund für ein erstes Projekt mit Qualitätsindikatoren. Der Hersteller gewinnt einen neuen Dienst, der Verbund nachweisbare
  Qualität. Zweitausendsiebenundzwanzig kommen die Integration und das erste Projekt; bis zweitausendneunundzwanzig erweitern wir das Netz,

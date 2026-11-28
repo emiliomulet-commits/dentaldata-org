@@ -240,7 +240,7 @@ PIEZAS = {
  "daarna", "2029–2031", "Lijn voor tandheelkundige beelden",
  "We willen ook praten met", "We willen ook praten met…", "Zorgverzekeraars", "praktijksoftware", "Leveranciers van praktijksoftware",
  "kimo", "KIMO", "healthri", "Health-RI", "knmt", "KNMT",
- "Praten we?", "Praten we?", "partners@softwareinabox.eu", "+34 601 398 868", "dentaldata.softwareinabox.eu",
+ "Praten we?", "Praten we?", "partners@softwareinabox.eu", "+34 601 398 868", "www.dentaldata.org",
 ], """We zoeken een Nederlandse technologiepartner, bij voorkeur een partner van Microsoft Azure, om samen één product te bouwen
  voor Spanje en Nederland, en een tandartsketen voor een pilot met kwaliteitsindicatoren vóór maart tweeduizend zevenentwintig. De eigen
  toepassing van de keten financiert de connector, en beide landen delen de kosten. In tweeduizend zevenentwintig en tweeduizend

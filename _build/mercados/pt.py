@@ -1,4 +1,4 @@
-# Dental Data Portugal · https://dentaldata.softwareinabox.eu/pt/
+# Dental Data Portugal · https://www.dentaldata.org/pt/
 # Mercado «pt»: seguradoras com rede, redes de clínicas e medição dos programas públicos (cheque-dentista).
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "idiomas"))
@@ -14,7 +14,7 @@ VIDEOS_LANG = "pt"
 
 JSONLD = r'''
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://dentaldata.softwareinabox.eu/pt/#webpage","url":"https://dentaldata.softwareinabox.eu/pt/","name":"Dental Data Portugal · Espaço de dados dentários federado","inLanguage":"pt-PT","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
+{"@type":"WebPage","@id":"https://www.dentaldata.org/pt/#webpage","url":"https://www.dentaldata.org/pt/","name":"Dental Data Portugal · Espaço de dados dentários federado","inLanguage":"pt-PT","isPartOf":{"@type":"WebSite","@id":"https://www.softwareinabox.eu/#website","name":"Software in a Box"},"publisher":{"@type":"Organization","@id":"https://www.softwareinabox.eu/#org","name":"Software in a Box","url":"https://www.softwareinabox.eu/"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Os dados saem da clínica?","acceptedAnswer":{"@type":"Answer","text":"Não. As fichas ficam no software de gestão de cada clínica, rede ou seguradora. Só circulam consentimentos, metadados e resultados agregados, segundo contratos de utilização que a máquina faz cumprir."}},
 {"@type":"Question","name":"As seguradoras podem usar os dados para fixar prémios?","acceptedAnswer":{"@type":"Answer","text":"Não. O Espaço Europeu de Dados de Saúde proíbe usar dados de saúde para publicidade ou para decisões que prejudiquem as pessoas, também nos seguros."}},
@@ -109,11 +109,11 @@ BLOQUES = {
 TEXTOS = {
 "m000": "<title>Dental Data Portugal · Espaço de dados dentários federado para o EEDS | Software in a Box</title>",
 "m001": 'content="A Dental Data é um espaço de dados dentários federado no Microsoft Azure: medir a qualidade entre clínicas sem mover um único processo clínico. Para seguradoras, redes de clínicas e programas públicos de saúde oral."',
-"m002": '<link rel="canonical" href="https://dentaldata.softwareinabox.eu/pt/">',
+"m002": '<link rel="canonical" href="https://www.dentaldata.org/pt/">',
 "m003": 'content="pt_PT"',
 "m004": '<meta property="og:title" content="Dental Data Portugal · Medir a qualidade entre clínicas sem mover um único processo">',
 "m005": 'content="Os indicadores são calculados na clínica e só viaja o resultado."',
-"m006": '<meta property="og:url" content="https://dentaldata.softwareinabox.eu/pt/">',
+"m006": '<meta property="og:url" content="https://www.dentaldata.org/pt/">',
 "m007": '<a class="brand" href="/pt/" aria-label="Dental Data Portugal, início">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Seguradoras</a></li><li><a href="#para-quien">Redes de clínicas</a></li><li><a href="#para-quien">SNS e reguladores</a></li><li><a href="#para-quien">Software e TI</a></li></ul>',
 "m017": '<li><a href="#destacados">Estudo, apresentação e vídeos</a></li><li><a href="#mercado-pt">O mercado português</a></li><li><a href="#preguntas">Perguntas frequentes</a></li><li><a href="https://datos.softwareinabox.eu/pt/">Os nossos espaços de dados</a></li>',

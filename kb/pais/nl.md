@@ -1,6 +1,6 @@
 # Dental Data en Países Bajos
 
-Página: https://dentaldata.softwareinabox.eu/nl/ (programa de partners).
+Página: https://www.dentaldata.org/nl/ (programa de partners).
 
 ## Qué buscamos
 Un socio tecnológico neerlandés, preferiblemente partner de Microsoft Azure, para construir con Software in a Box un único producto y llevarlo a España y Países Bajos. Lo aprendido con una cadena en Madrid acelera el piloto en Ámsterdam y al revés; se comparten costes y se habla con más fuerza ante los reguladores.

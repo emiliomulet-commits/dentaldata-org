@@ -1,7 +1,7 @@
 # Países Bajos y los demás países
 
 ## Alianza España–Países Bajos
-Software in a Box busca un socio tecnológico neerlandés (preferiblemente partner de Microsoft Azure) para construir un único producto y llevarlo a los dos mercados. Lo aprendido con una cadena en Madrid acelera el piloto en Ámsterdam y al revés; se comparten costes y se habla con más fuerza ante los reguladores. Programa: https://dentaldata.softwareinabox.eu/nl/
+Software in a Box busca un socio tecnológico neerlandés (preferiblemente partner de Microsoft Azure) para construir un único producto y llevarlo a los dos mercados. Lo aprendido con una cadena en Madrid acelera el piloto en Ámsterdam y al revés; se comparten costes y se habla con más fuerza ante los reguladores. Programa: https://www.dentaldata.org/nl/
 
 Países Bajos: 9.555 dentistas activos en 2025 (53 por 100.000 habitantes, una cuarta parte formada en el extranjero); cerca del 30 % de las consultas no admite pacientes nuevos; más de 500 consultas en manos de fondos de capital riesgo (≈30 % de la facturación, más de 21 cadenas); cobertura pública del 33 % del coste dental. La Wet GIS crea una autoridad única de datos de salud. Necesidad principal: comparar consultas tras adquisiciones sin migrar expedientes.
 

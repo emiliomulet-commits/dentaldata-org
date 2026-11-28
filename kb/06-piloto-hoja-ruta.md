@@ -4,7 +4,7 @@
 Una **cadena dental o una aseguradora** en España para un piloto de **indicadores de calidad** entre clínicas, antes de marzo de 2027. También interesan proveedores de software de gestión clínica, partners de Microsoft/integradores, fabricantes de implantes, materiales o IA, y clínicas independientes (a través de colegios o redes de aseguradoras).
 
 ## Cómo participar
-Formulario en https://dentaldata.softwareinabox.eu/es/#contacto, o correo a partners@softwareinabox.eu, o teléfono +34 601 398 868. Se propone una reunión para ver cómo encaja.
+Formulario en https://www.dentaldata.org/es/#contacto, o correo a partners@softwareinabox.eu, o teléfono +34 601 398 868. Se propone una reunión para ver cómo encaja.
 
 ## Coste
 Depende del número de clínicas y del caso de uso; se concreta en una reunión. En el piloto, el caso de uso interno de la cadena o aseguradora financia el despliegue del conector. No hay tarifas publicadas.
