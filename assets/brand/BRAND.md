@@ -66,7 +66,7 @@ La marca ya no usa verde petróleo: azul marino, blanco y oro.
 | Antetítulo | Hanken Grotesk | 700 | 13,5 px, mayúsculas, espaciado 0,14 em, en oro |
 | Texto | Hanken Grotesk | 400 | 17 px, interlineado 1,55 |
 
-Fuentes: `https://www.softwareinabox.eu/assets/fonts.css` (alojadas en el propio dominio, sin Google Fonts).
+Fuentes: `/assets/fonts/fonts.css` (alojadas en el propio dominio, sin Google Fonts).
 
 ## Estado
 - Español (`/es/`), neerlandés (`/nl/`) y página de inicio (`/`): marca nueva aplicada (16/11/2026).
