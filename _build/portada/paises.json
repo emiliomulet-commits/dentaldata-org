@@ -1,0 +1,23 @@
+{
+  "_nota": "Lista única de países activos. Para activar uno: añadir una entrada con su código ISO y ejecutar python3 _build/portada/generar.py. punto = nodo en el mapa; etiqueta = [x, y, alineación, dentro|fuera].",
+  "paises": [
+    {"iso": "ES", "en": "Spain", "punto": [172, 792], "etiqueta": [172, 822, "middle", "dentro"],
+     "paginas": [{"url": "/es/", "hreflang": "es-ES", "lang": "es", "nombre": "España", "mensaje": "Piloto con cadenas y aseguradoras"}]},
+    {"iso": "PT", "en": "Portugal", "punto": [70, 790], "etiqueta": [30, 775, "end", "fuera"],
+     "paginas": [{"url": "/pt/", "hreflang": "pt-PT", "lang": "pt", "nombre": "Portugal", "mensaje": "Seguradoras e redes de clínicas"}]},
+    {"iso": "FR", "en": "France", "punto": [300, 640], "etiqueta": [300, 670, "middle", "dentro"],
+     "paginas": [{"url": "/fr/", "hreflang": "fr-FR", "lang": "fr", "nombre": "France", "mensaje": "Complémentaires et centres de santé"}]},
+    {"iso": "BE", "en": "Belgium", "punto": [352, 556], "etiqueta": [308, 560, "end", "fuera"],
+     "paginas": [{"url": "/nl-be/", "hreflang": "nl-BE", "lang": "nl", "nombre": "België", "idioma": "Nederlands", "mensaje": "Partners gezocht voor een alliantie"},
+                 {"url": "/fr-be/", "hreflang": "fr-BE", "lang": "fr", "nombre": "Belgique", "idioma": "Français", "mensaje": "Partenaires recherchés pour une alliance"}]},
+    {"iso": "NL", "en": "Netherlands", "punto": [376, 512], "etiqueta": [328, 503, "end", "fuera"],
+     "paginas": [{"url": "/nl/", "hreflang": "nl-NL", "lang": "nl", "nombre": "Nederland", "mensaje": "Partnerprogramma"}]},
+    {"iso": "DE", "en": "Germany", "punto": [456, 535], "etiqueta": [452, 565, "middle", "dentro"],
+     "paginas": [{"url": "/de/", "hreflang": "de-DE", "lang": "de", "nombre": "Deutschland", "mensaje": "Partner für PVS und MVZ"}]},
+    {"iso": "DK", "en": "Denmark", "punto": [430, 412], "etiqueta": [404, 418, "end", "fuera"],
+     "paginas": [{"url": "/da/", "hreflang": "da-DK", "lang": "da", "nombre": "Danmark", "mensaje": "Partnere søges til en alliance"}]},
+    {"iso": "IT", "en": "Italy", "punto": [446, 694], "etiqueta": [446, 722, "middle", "dentro"],
+     "paginas": [{"url": "/it/", "hreflang": "it-IT", "lang": "it", "nombre": "Italia", "mensaje": "Catene e fondi sanitari"}]}
+  ],
+  "conexiones": [["PT","ES"],["ES","FR"],["ES","IT"],["FR","IT"],["FR","BE"],["BE","NL"],["NL","DE"],["DE","DK"],["DE","IT"],["PT","FR"],["NL","DK"]]
+}

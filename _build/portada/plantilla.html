@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!-- Generado por _build/portada/generar.py. No editar a mano: cambiar plantilla.html o paises.json. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dental Data · Federated dental data space for Europe | Software in a Box</title>
+<meta name="description" content="A federated dental health data space for the European Health Data Space. Partner programmes open in {{NUM}} countries: choose yours on the map.">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.dentaldata.org/">
+<meta property="og:title" content="One dental data space. {{NUM_MAY}} countries.">
+<meta property="og:description" content="Partner programmes open in {{NUM}} European countries. Choose yours on the map.">
+<meta property="og:image" content="https://www.dentaldata.org/assets/brand/og-dentaldata.png">
+<link rel="canonical" href="https://www.dentaldata.org/">
+{{HREFLANG}}
+<link rel="alternate" hreflang="en" href="https://www.dentaldata.org/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.dentaldata.org/">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--navy:#0B2545;--navy2:#14335C;--gold:#C9A227;--soft:#EDBC6C;--on:#3E70AB;--off:#24497A;--muted:#C9D3E0;--brand:Montserrat,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--navy);color:#fff;font:17px/1.5 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--soft);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);max-width:1500px;margin:auto;padding:24px 20px 28px;gap:8px}
+.logo{display:block;width:220px;height:auto}
+h1{font:600 clamp(32px,3.5vw,52px)/1.08 var(--brand);letter-spacing:-.02em;margin:26px 0 12px;text-wrap:balance}
+.intro p{color:var(--muted);margin:0;max-width:46ch}
+ul{list-style:none;margin:0;padding:0}
+.lista a{display:flex;align-items:center;gap:13px;min-height:54px;padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.14);text-decoration:none;border-radius:4px}
+.lista li:last-child a{border-bottom-color:transparent}
+.lista abbr{flex:none;width:34px;text-align:center;font-weight:700;font-size:14px;line-height:24px;border-radius:5px;background:var(--on);text-decoration:none}
+.lista span{display:block;line-height:1.25}
+.lista b{font-size:17px}.lista i{display:block;font-style:normal;font-size:14.5px;color:var(--muted)}
+.lista a.hi{background:rgba(255,255,255,.09)}.lista a.hi abbr{background:var(--gold);color:var(--navy)}
+.lista em{margin-left:6px;font-style:normal;font-size:13px;font-weight:600;color:var(--soft)}
+.mapa{position:relative;margin:0 -20px}
+.mapa svg{display:block;width:100%;height:auto}
+.vec{fill:#113056}
+.off{fill:var(--off);stroke:#5C7FAA;stroke-width:.9}
+.off:hover{fill:#2E5789}
+.on{fill:var(--on);stroke:var(--soft);stroke-width:1.6;stroke-linejoin:round;transition:fill .18s}
+.pais{cursor:pointer;outline:none}
+.toque{fill:transparent}
+.rec{fill:rgba(11,37,69,.6);stroke:#5C7FAA;stroke-width:.9}
+.recn{fill:var(--muted);font-size:12px}
+.pais.hi .on{fill:var(--gold);stroke:#fff}
+.pais:focus-visible .on{fill:var(--gold);stroke:#fff;stroke-width:4}
+.arcos path{fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linecap:round;opacity:.75;stroke-dasharray:1;transition:opacity .18s}
+.arcos.foco path{opacity:.14}.arcos.foco path.hi{opacity:1;stroke:#fff;stroke-width:2.6}
+.arcos,.et{pointer-events:none}
+.nodo{fill:#fff;stroke:var(--navy);stroke-width:2.5}
+.et text{fill:#fff;font-weight:700}.nom{font-size:20px}.cod{display:none;font-size:33px}
+.et.fuera text{paint-order:stroke;stroke:var(--navy);stroke-width:5;stroke-linejoin:round}
+.et.dentro.hi text{fill:var(--navy)}
+.leyenda{display:flex;flex-wrap:wrap;gap:4px 22px;padding:8px 20px 0;font-size:14.5px;color:var(--muted)}
+.leyenda span{display:flex;align-items:center;gap:8px}
+.leyenda s{position:relative;width:24px;height:16px;border-radius:4px;background:var(--off);border:1px solid #5C7FAA}
+.leyenda s.a{background:var(--on);border-color:var(--soft)}
+.leyenda s.a::after{content:"";position:absolute;inset:4px 8px;border-radius:50%;background:#fff}
+.ficha{position:absolute;z-index:2;width:max-content;max-width:270px;padding:13px 16px;border-radius:10px;background:#fff;color:#1E2633;box-shadow:0 12px 34px rgba(3,12,26,.5);transform:translate(-50%,calc(-100% - 20px));pointer-events:none}
+.ficha.bajo{transform:translate(-50%,24px)}
+.ficha[hidden]{display:none}
+.ficha.fija{pointer-events:auto}
+.ficha b{display:block;font:600 19px/1.2 var(--brand);color:var(--navy)}
+.ficha p{margin:3px 0 0;font-size:15px;line-height:1.35;color:#5B6573}
+.ficha a{display:block;margin-top:9px;padding:10px 14px;border-radius:7px;background:var(--gold);color:var(--navy);font-weight:700;text-align:center;text-decoration:none}
+.ficha a:hover{background:var(--soft)}.ficha a:focus-visible{outline-color:var(--navy)}
+.ficha.mini{padding:7px 12px;font-size:14.5px;color:#5B6573}.ficha.mini strong{color:var(--navy)}
+.mas{background:var(--navy2)}
+.mas>div{display:grid;max-width:1500px;margin:auto;padding:10px 20px}
+.mas a{display:block;padding:20px 0;text-decoration:none}
+.mas a+a{border-top:1px solid rgba(255,255,255,.16)}
+.mas b{font:600 20px/1.25 var(--brand);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
+.mas a:hover b{color:var(--soft)}
+.mas span{display:block;margin-top:8px;color:var(--muted);font-size:16px}
+footer{max-width:1500px;margin:auto;padding:22px 20px 34px;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;align-items:baseline;font-size:14px;color:#AAB7C8}
+footer p{margin:0}footer a{display:inline-block;padding:3px 0}
+@media(max-width:899px){.nom,.recn{display:none}.cod{display:block}.nodo{r:9px}.lista{margin-top:14px}.on{stroke-width:2.4}.arcos path{stroke-width:2.6}}
+@media(min-width:900px){
+ .hero{grid-template-columns:minmax(330px,1fr) minmax(0,2fr);grid-template-rows:auto 1fr;padding:26px 0 26px clamp(24px,3vw,48px);gap:16px clamp(16px,2.5vw,44px)}
+ .mapa{grid-column:2;grid-row:1/3;margin:0;align-self:center}
+ .mapa svg{height:min(86vh,66vw);min-height:560px}
+ .leyenda{padding:6px 24px 0 9%}
+ .lista a{min-height:46px;padding:4px 8px}.lista b{font-size:16px}.lista i{font-size:14px}
+ .intro h1{margin:clamp(18px,3vh,38px) 0 10px}
+ .mas>div{grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);padding:8px clamp(24px,3vw,48px)}.mas a+a{border:0}
+ footer{padding-inline:clamp(24px,3vw,48px)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .pais .on{animation:encender .5s calc(.35s + var(--i)*.1s) both}
+ .nodo{transform-box:fill-box;transform-origin:center;animation:nodo .35s calc(.55s + var(--i)*.1s) both}
+ .arcos path{animation:trazo .55s calc(1s + var(--i)*.08s) both}
+ @keyframes encender{from{fill:var(--off);stroke:#5C7FAA}}
+ @keyframes nodo{from{transform:scale(0)}}
+ @keyframes trazo{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><main><div class="hero">
+<header class="intro">
+<img class="logo" src="/assets/brand/dentaldata-logo-horizontal-white.svg" alt="Dental Data" width="220" height="40">
+<h1>One dental data space. {{NUM_MAY}} countries.</h1>
+<p>A federated dental health data space for the European Health Data Space. Records stay in the practice. Choose your country to see its partner programme.</p>
+</header>
+<section class="mapa" aria-label="Map of the European Union">
+<svg viewBox="-84 0 1084 {{H}}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Countries with a partner programme open">
+<defs><linearGradient id="gx"><stop stop-color="#000"/><stop offset=".1" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><linearGradient id="gy" x2="0" y2="1"><stop stop-color="#000"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="my" maskUnits="userSpaceOnUse" x="-84" y="0" width="1084" height="980"><rect x="-84" width="1084" height="980" fill="url(#gy)"/></mask><mask id="mx" maskUnits="userSpaceOnUse" x="-84" y="0" width="1084" height="980"><rect x="-84" width="1084" height="980" fill="url(#gx)" mask="url(#my)"/></mask></defs>
+<path class="vec" mask="url(#mx)" aria-hidden="true" d="{{VECINOS}}"/>
+<g aria-hidden="true">{{INACTIVOS}}</g>
+{{CAPAS}}
+<g class="arcos" aria-hidden="true">{{ARCOS}}</g>
+<g aria-hidden="true">{{ETIQUETAS}}</g>
+</svg>
+<div class="leyenda"><span><s class="a"></s>Partner programme open</span><span><s></s>EU country not open yet</span></div>
+<div class="ficha" id="ficha" hidden></div>
+</section>
+<nav class="lista" aria-label="Countries"><ul>
+{{LISTA}}
+</ul></nav>
+</div>
+<section class="mas"><div>
+<a href="/en/" hreflang="en"><b>Europe: partners and markets</b><span>The overview for all markets, in English, with animated presentations and voice-over.</span></a>
+<a href="/en/#contacto" hreflang="en"><b>Your country is not here yet?</b><span>Write to us and become our first partner there.</span></a>
+</div></section></main>
+<footer><p>A <a href="https://www.softwareinabox.eu/">Software in a Box</a> initiative, Madrid and Brussels. Not an EU institution or an official EHDS service.</p><p><a href="https://dev.dentaldata.org/">Developer portal (team only)</a></p><p>Map data: Natural Earth</p></footer>
+<script>
+{
+const D={{INFO}},$$=s=>[...document.querySelectorAll(s)],mapa=document.querySelector('.mapa'),svg=mapa.querySelector('svg'),f=document.getElementById('ficha'),arcos=document.querySelector('.arcos');
+let fijo=null,toque=false;
+const marcar=c=>{
+  $$('[data-c]').forEach(x=>x.classList.toggle('hi',x.dataset.c===c));
+  arcos.classList.toggle('foco',!!c);
+  arcos.querySelectorAll('path').forEach(x=>x.classList.toggle('hi',!!c&&x.dataset.e.split(' ').includes(c)));
+};
+const nodo=(t,txt,o={})=>{const n=Object.assign(document.createElement(t),o);n.textContent=txt;return n};
+const situar=(x,y)=>{
+  f.hidden=false;
+  const p=new DOMPoint(x,y).matrixTransform(svg.getScreenCTM()),m=mapa.getBoundingClientRect(),w=f.offsetWidth/2+10;
+  f.style.left=Math.max(w-Math.max(0,m.left-4),Math.min(m.width-w,p.x-m.left))+'px';
+  f.style.top=p.y-m.top+'px';
+  f.classList.toggle('bajo',p.y-f.offsetHeight-30<0);
+};
+const ficha=(c,fija)=>{
+  const {p,g}=D[c];f.className='ficha'+(fija?' fija':'');f.replaceChildren();
+  f.append(nodo('b',g.map(q=>q[2]).join(' / ')));
+  if(g.length===1)f.append(nodo('p',g[0][3],{lang:g[0][1]}));
+  else f.append(nodo('p',fija?'Choose a language':'Available in '+g.map(q=>q[4]).join(' and ')));
+  if(fija)g.forEach(q=>f.append(nodo('a',g.length>1?q[4]:'Open '+q[2],{href:q[0],lang:g.length>1?q[1]:'en'})));
+  situar(...p);
+};
+const exp=v=>$$('.pais[aria-expanded]').forEach(a=>a.setAttribute('aria-expanded',v===a.dataset.c));
+const cerrar=()=>{fijo=null;f.hidden=true;marcar(null);exp(null)};
+addEventListener('pointerdown',e=>{toque=e.pointerType!=='mouse';if(fijo&&!e.target.closest('.ficha,.pais'))cerrar()},true);
+$$('.pais').forEach(a=>{
+  const c=a.dataset.c,ver=()=>{if(!fijo){marcar(c);ficha(c)}},dejar=()=>{if(!fijo)cerrar()};
+  a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')ver()});
+  a.addEventListener('pointerleave',dejar);
+  a.addEventListener('focus',()=>{if(a.matches(':focus-visible')){fijo=null;ver()}});
+  a.addEventListener('blur',dejar);
+  a.addEventListener('click',e=>{
+    const teclado=e.detail===0;
+    if(D[c].g.length===1&&(teclado||!toque))return;
+    e.preventDefault();fijo=c;marcar(c);ficha(c,true);exp(c);
+    if(teclado)f.querySelector('a').focus();
+  });
+  a.addEventListener('keydown',e=>{if(e.key===' '&&a.getAttribute('role')==='button'){e.preventDefault();a.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,detail:0}))}});
+});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!f.hidden){const a=fijo&&document.querySelector('.pais[data-c="'+fijo+'"]');const d=f.contains(document.activeElement);cerrar();if(a&&d){a.focus();f.hidden=true}}});
+f.addEventListener('focusout',e=>{if(fijo&&e.relatedTarget&&!f.contains(e.relatedTarget))cerrar()});
+$$('.lista a').forEach(a=>{
+  const si=()=>{fijo=null;f.hidden=true;exp(null);marcar(a.dataset.c)},no=()=>{if(!fijo)marcar(null)};
+  a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')si()});a.addEventListener('pointerleave',no);
+  a.addEventListener('focus',si);a.addEventListener('blur',no);
+});
+$$('.off').forEach(p=>{
+  p.addEventListener('pointerenter',e=>{if(fijo||e.pointerType!=='mouse')return;f.className='ficha mini';f.replaceChildren(nodo('strong',p.dataset.n),' Not open yet');situar(+p.dataset.x,+p.dataset.y)});
+  p.addEventListener('pointerleave',()=>{if(!fijo)f.hidden=true});
+});
+addEventListener('resize',()=>{if(!f.hidden)cerrar()});
+// Sugerencia según el idioma del navegador: solo marca la fila, nunca redirige
+const filas=$$('.lista a');
+for(const l of navigator.languages||[]){
+  const [id,reg]=l.toLowerCase().split('-');if(id==='en')break;
+  const r=filas.find(a=>reg?a.hreflang.toLowerCase()===l.toLowerCase()||(a.lang===id&&a.dataset.c.toLowerCase()===reg):a.lang===id&&!/-be$/i.test(a.hreflang));
+  if(r){r.querySelector('b').after(nodo('em','Your language',{lang:'en'}));break}
+}
+}
+</script></body></html>
