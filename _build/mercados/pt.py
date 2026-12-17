@@ -114,7 +114,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data Portugal · Medir a qualidade entre clínicas sem mover um único processo">',
 "m005": 'content="Os indicadores são calculados na clínica e só viaja o resultado."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/pt/">',
-"m007": '<a class="brand" href="/pt/" aria-label="Dental Data Portugal, início">',
+"m007": '<a class="brand" href="/" title="Todos os países" aria-label="Dental Data: Todos os países">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Seguradoras</a></li><li><a href="#para-quien">Redes de clínicas</a></li><li><a href="#para-quien">SNS e reguladores</a></li><li><a href="#para-quien">Software e TI</a></li></ul>',
 "m017": '<li><a href="#destacados">Estudo, apresentação e vídeos</a></li><li><a href="#mercado-pt">O mercado português</a></li><li><a href="#preguntas">Perguntas frequentes</a></li><li><a href="https://datos.softwareinabox.eu/pt/">Os nossos espaços de dados</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Fale connosco</a>\n  <button',

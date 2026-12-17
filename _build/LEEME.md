@@ -27,3 +27,5 @@ La portada se genera desde `_build/portada/`. No editar `index.html` a mano.
 | `mapa.mjs` | Crea `mapa.json`; solo se repite si cambia la UE o el encuadre |
 
 Activar un país: crear su página (`at/index.html`), añadir su entrada en `paises.json` y ejecutar `python3 _build/portada/generar.py`. El titular, la lista, el mapa y las etiquetas hreflang se actualizan solos. El script falla si falta la página enlazada.
+
+El logotipo de la cabecera de cada país lleva al mapa (`/`), y la portada ilumina el país del que llega el visitante.

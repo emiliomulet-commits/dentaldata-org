@@ -110,7 +110,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data België · Uw tandheelkundige dataruimte begint hier">',
 "m005": 'content="Het RIZIV ziet wat vergoed wordt. Dental Data maakt de rest van het tandheelkundige dossier zichtbaar, zonder één dossier te verplaatsen."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/nl-be/">',
-"m007": '<a class="brand" href="/nl-be/" aria-label="Dental Data België, home">',
+"m007": '<a class="brand" href="/" title="Alle landen" aria-label="Dental Data: Alle landen">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Instellingen</a></li><li><a href="#para-quien">Ziekenfondsen</a></li><li><a href="#para-quien">Beroepsverenigingen</a></li><li><a href="#para-quien">Ketens en integratoren</a></li></ul>',
 "m017": '<li><a href="#destacados">Studie, presentatie en video\'s</a></li><li><a href="#markt">De Belgische markt</a></li><li><a href="#preguntas">Veelgestelde vragen</a></li><li><a href="https://datos.softwareinabox.eu/nl-be/">Onze dataruimtes</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Praat met ons</a>\n  <button',

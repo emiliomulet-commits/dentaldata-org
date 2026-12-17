@@ -109,7 +109,7 @@ REEMPLAZOS = [
  'content="Compare quality across practices and apply AI to images without moving a single record. One federated dental data space for Europe."'),
 ('<meta property="og:url" content="https://www.dentaldata.org/es/">', '<meta property="og:url" content="https://www.dentaldata.org/en/">'),
 # ---- cabecera visible ----
-('<a class="brand" href="/es/" aria-label="Dental Data España, inicio">', '<a class="brand" href="/en/" aria-label="Dental Data Europe, home">'),
+('<a class="brand" href="/" title="Todos los países" aria-label="Dental Data: Todos los países">', '<a class="brand" href="/" title="All countries" aria-label="Dental Data: All countries">'),
 ('<span class="sub">sobre Microsoft Azure</span>', '<span class="sub">on Microsoft Azure</span>'),
 ('aria-label="Menú principal"', 'aria-label="Main menu"'),
 ('aria-controls="m1">Solución ', 'aria-controls="m1">Solution '),

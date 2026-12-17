@@ -110,7 +110,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data Deutschland · Ihr zahnmedizinischer Datenraum beginnt hier">',
 "m005": 'content="Die ePA steht. Dental Data liefert die fehlenden Bausteine: Datenqualität, Konnektoren für PVS-Hersteller und föderierte Analysen für MVZ."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/de/">',
-"m007": '<a class="brand" href="/de/" aria-label="Dental Data Deutschland, Startseite">',
+"m007": '<a class="brand" href="/" title="Alle Länder" aria-label="Dental Data: Alle Länder">',
 "m015": '<ul id="m2"><li><a href="#para-quien">PVS-Hersteller</a></li><li><a href="#para-quien">MVZ und Ketten</a></li><li><a href="#para-quien">Azure-Integratoren</a></li><li><a href="#para-quien">Industrie und Forschung</a></li></ul>',
 "m017": '<li><a href="#destacados">Studie, Präsentation und Videos</a></li><li><a href="#markt">Der deutsche Markt</a></li><li><a href="#preguntas">Häufige Fragen</a></li><li><a href="https://datos.softwareinabox.eu/de/">Unsere Datenräume</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Gespräch vereinbaren</a>\n  <button',

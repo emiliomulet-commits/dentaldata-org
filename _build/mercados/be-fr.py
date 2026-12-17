@@ -110,7 +110,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data Belgique · Votre espace de données dentaires commence ici">',
 "m005": 'content="L’INAMI voit ce qui est remboursé. Dental Data rend visible le reste du dossier dentaire, sans déplacer un seul dossier."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/fr-be/">',
-"m007": '<a class="brand" href="/fr-be/" aria-label="Dental Data Belgique, accueil">',
+"m007": '<a class="brand" href="/" title="Tous les pays" aria-label="Dental Data: Tous les pays">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Institutions</a></li><li><a href="#para-quien">Mutualités</a></li><li><a href="#para-quien">Associations professionnelles</a></li><li><a href="#para-quien">Chaînes et intégrateurs</a></li></ul>',
 "m017": '<li><a href="#destacados">Étude, présentation et vidéos</a></li><li><a href="#marche">Le marché belge</a></li><li><a href="#preguntas">Questions fréquentes</a></li><li><a href="https://datos.softwareinabox.eu/fr-be/">Nos espaces de données</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Parlons-en</a>\n  <button',

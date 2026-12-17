@@ -9,7 +9,7 @@ CLAVES = {
 "m004": '<meta property="og:title" content="Dental Data · Tu espacio de datos dental empieza aquí">',
 "m005": 'content="Compara la calidad entre tus clínicas y aplica IA a las imágenes sin mover un solo expediente. Piloto en España antes de marzo de 2027."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/es/">',
-"m007": '<a class="brand" href="/es/" aria-label="Dental Data España, inicio">',
+"m007": '<a class="brand" href="/" title="Todos los países" aria-label="Dental Data: Todos los países">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Cadenas dentales</a></li><li><a href="#para-quien">Aseguradoras</a></li><li><a href="#para-quien">Clínicas independientes</a></li><li><a href="#para-quien">Software de gestión e IA</a></li></ul>',
 "m017": '<li><a href="#destacados">Estudio, presentación y vídeos</a></li><li><a href="#espana">El mercado español</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li><li><a href="https://datos.softwareinabox.eu/">Nuestros espacios de datos</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Únete al piloto</a>\n  <button',
