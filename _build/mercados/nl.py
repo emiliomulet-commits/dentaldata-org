@@ -113,7 +113,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data · Kwaliteit aantonen zonder één dossier te verplaatsen">',
 "m005": 'content="Indicatoren worden in de praktijk berekend, alleen het resultaat reist. Partnerprogramma Nederland."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/nl/">',
-"m007": '<a class="brand" href="/nl/" aria-label="Dental Data Nederland, home">',
+"m007": '<a class="brand" href="/" title="Alle landen" aria-label="Dental Data: Alle landen">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Ketens</a></li><li><a href="#para-quien">Zorgverzekeraars</a></li><li><a href="#para-quien">Gemeenten en VWS</a></li><li><a href="#para-quien">IT-partners</a></li></ul>',
 "m017": '<li><a href="#destacados">Studie, presentatie en video\'s</a></li><li><a href="#nederland">De Nederlandse markt</a></li><li><a href="#preguntas">Veelgestelde vragen</a></li><li><a href="https://datos.softwareinabox.eu/nl/">Onze dataruimtes</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Word partner</a>\n  <button',

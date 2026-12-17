@@ -181,7 +181,10 @@ $$('.off').forEach(p=>{
 addEventListener('resize',()=>{if(!f.hidden)cerrar()});
 // Sugerencia según el idioma del navegador: solo marca la fila, nunca redirige
 const filas=$$('.lista a');
-for(const l of navigator.languages||[]){
+// Si viene de una página de país (clic en el logotipo), ese país aparece iluminado y marcado
+let origen=null;try{const r=new URL(document.referrer);if(r.origin===location.origin)origen=filas.find(x=>x.pathname===r.pathname.replace(/index\.html$/,''))}catch{}
+if(origen){marcar(origen.dataset.c);origen.querySelector('b').after(nodo('em','You were here',{lang:'en'}))}
+else for(const l of navigator.languages||[]){
   const [id,reg]=l.toLowerCase().split('-');if(id==='en')break;
   const r=filas.find(a=>reg?a.hreflang.toLowerCase()===l.toLowerCase()||(a.lang===id&&a.dataset.c.toLowerCase()===reg):a.lang===id&&!/-be$/i.test(a.hreflang));
   if(r){r.querySelector('b').after(nodo('em','Your language',{lang:'en'}));break}

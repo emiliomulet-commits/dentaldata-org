@@ -114,7 +114,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data Italia · Misurare la qualità tra gli studi senza spostare una sola cartella">',
 "m005": 'content="Gli indicatori si calcolano nello studio, viaggia solo il risultato."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/it/">',
-"m007": '<a class="brand" href="/it/" aria-label="Dental Data Italia, home">',
+"m007": '<a class="brand" href="/" title="Tutti i paesi" aria-label="Dental Data: Tutti i paesi">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Catene odontoiatriche</a></li><li><a href="#para-quien">Fondi e assicurazioni</a></li><li><a href="#para-quien">Regioni e ASL</a></li><li><a href="#para-quien">Software house</a></li></ul>',
 "m017": '<li><a href="#destacados">Studio, presentazione e video</a></li><li><a href="#mercato">Il mercato italiano</a></li><li><a href="#preguntas">Domande frequenti</a></li><li><a href="https://datos.softwareinabox.eu/it/">I nostri spazi di dati</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Contattaci</a>\n  <button',

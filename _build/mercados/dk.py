@@ -110,7 +110,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data Danmark · Dit dentale dataområde starter her">',
 "m005": 'content="Børnenes tandsundhed er i SCOR. Dental Data gør voksentandplejen synlig, uden at en eneste journal forlader klinikken."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/da/">',
-"m007": '<a class="brand" href="/da/" aria-label="Dental Data Danmark, forside">',
+"m007": '<a class="brand" href="/" title="Alle lande" aria-label="Dental Data: Alle lande">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Myndigheder</a></li><li><a href="#para-quien">Regioner</a></li><li><a href="#para-quien">Tandlægeforeningen</a></li><li><a href="#para-quien">Kæder og integratorer</a></li></ul>',
 "m017": '<li><a href="#destacados">Undersøgelse, præsentation og videoer</a></li><li><a href="#marked">Det danske marked</a></li><li><a href="#preguntas">Ofte stillede spørgsmål</a></li><li><a href="https://datos.softwareinabox.eu/da/">Vores dataområder</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Tal med os</a>\n  <button',

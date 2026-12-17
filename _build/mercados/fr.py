@@ -114,7 +114,7 @@ TEXTOS = {
 "m004": '<meta property="og:title" content="Dental Data France · Mesurer la qualité des soins dentaires sans déplacer un seul dossier">',
 "m005": 'content="Les indicateurs sont calculés au cabinet, seul le résultat circule. Hébergement en Europe, avec une option souveraine."',
 "m006": '<meta property="og:url" content="https://www.dentaldata.org/fr/">',
-"m007": '<a class="brand" href="/fr/" aria-label="Dental Data France, accueil">',
+"m007": '<a class="brand" href="/" title="Tous les pays" aria-label="Dental Data: Tous les pays">',
 "m015": '<ul id="m2"><li><a href="#para-quien">Complémentaires</a></li><li><a href="#para-quien">Centres de santé et réseaux</a></li><li><a href="#para-quien">Assurance maladie et ARS</a></li><li><a href="#para-quien">Éditeurs et DSI</a></li></ul>',
 "m017": '<li><a href="#destacados">Étude, présentation et vidéos</a></li><li><a href="#marche">Le marché français</a></li><li><a href="#preguntas">Questions fréquentes</a></li><li><a href="https://datos.softwareinabox.eu/fr/">Nos espaces de données</a></li>',
 "m018": '<a class="tbtn white" href="#contacto">Nous contacter</a>\n  <button',
